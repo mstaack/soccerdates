@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26T14:39:08.316Z",
+ "generatedAt": "2026-11-28T13:49:04.142Z",
  "matches": [
   {
    "id": "194099",
@@ -86,67 +86,6 @@
    "kickoff": "2026-11-17T19:45:00.000Z",
    "home": "Bosnien-Herzegowina",
    "away": "Rumänien",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "193855",
-   "competition": "bl2",
-   "round": "13. Spieltag",
-   "kickoff": "2026-11-27T17:30:00.000Z",
-   "home": "1. FC Heidenheim 1846",
-   "away": "1. FC Nürnberg",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 3",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "193857",
-   "competition": "bl2",
-   "round": "13. Spieltag",
-   "kickoff": "2026-11-27T17:30:00.000Z",
-   "home": "VfL Bochum",
-   "away": "SV Darmstadt 98",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 4",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "197888",
-   "competition": "bl1",
-   "round": "11. Spieltag",
-   "kickoff": "2026-11-27T19:30:00.000Z",
-   "home": "SV Werder Bremen",
-   "away": "Borussia Mönchengladbach",
-   "tv": [
-    "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "193658",
-   "competition": "pl",
-   "round": "12. Spieltag",
-   "kickoff": "2026-11-27T20:00:00.000Z",
-   "home": "Nottingham Forest",
-   "away": "FC Chelsea",
-   "tv": [
-    "Sky Sport Premier League",
-    "Sky Sport Austria 3"
-   ]
-  },
-  {
-   "id": "198452",
-   "competition": "liga",
-   "round": "14. Spieltag",
-   "kickoff": "2026-11-27T20:00:00.000Z",
-   "home": "UD Levante",
-   "away": "Racing Santander",
    "tv": [
     "DAZN"
    ]
@@ -417,7 +356,8 @@
    "home": "Brighton and Hove Albion",
    "away": "Newcastle United",
    "tv": [
-    "Sky Sport Premier League"
+    "Sky Sport Premier League",
+    "Sky Sport"
    ]
   },
   {
@@ -428,7 +368,8 @@
    "home": "Crystal Palace",
    "away": "Hull City AFC",
    "tv": [
-    "Sky Sport Premier League"
+    "Sky Sport Premier League",
+    "Sky Sport"
    ]
   },
   {
@@ -439,7 +380,8 @@
    "home": "FC Fulham",
    "away": "AFC Bournemouth",
    "tv": [
-    "Sky Sport Premier League"
+    "Sky Sport Premier League",
+    "Sky Sport"
    ]
   },
   {
@@ -450,7 +392,8 @@
    "home": "AFC Sunderland",
    "away": "Tottenham Hotspur",
    "tv": [
-    "Sky Sport Premier League"
+    "Sky Sport Premier League",
+    "WOW"
    ]
   },
   {
@@ -911,7 +854,10 @@
    "kickoff": "2026-12-05T15:00:00.000Z",
    "home": "AFC Bournemouth",
    "away": "Hull City AFC",
-   "tv": []
+   "tv": [
+    "Sky Sport Mix",
+    "WOW"
+   ]
   },
   {
    "id": "193671",
@@ -929,7 +875,10 @@
    "kickoff": "2026-12-05T15:00:00.000Z",
    "home": "FC Chelsea",
    "away": "FC Liverpool",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193674",
