@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:41:17.410Z",
+ "generatedAt": "2026-12-05T13:57:43.842Z",
  "matches": [
   {
    "id": "194099",
@@ -91,55 +91,6 @@
    ]
   },
   {
-   "id": "198489",
-   "competition": "bl2",
-   "round": "14. Spieltag",
-   "kickoff": "2026-12-04T17:30:00.000Z",
-   "home": "Arminia Bielefeld",
-   "away": "Dynamo Dresden",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 3",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198490",
-   "competition": "bl2",
-   "round": "14. Spieltag",
-   "kickoff": "2026-12-04T17:30:00.000Z",
-   "home": "Energie Cottbus",
-   "away": "VfL Osnabrück",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 4",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198284",
-   "competition": "bl1",
-   "round": "12. Spieltag",
-   "kickoff": "2026-12-04T19:30:00.000Z",
-   "home": "FC Bayern München",
-   "away": "SC Paderborn 07",
-   "tv": [
-    "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "200071",
-   "competition": "liga",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-04T20:00:00.000Z",
-   "home": "Deportivo Alaves",
-   "away": "Espanyol Barcelona",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
    "id": "198486",
    "competition": "bl2",
    "round": "14. Spieltag",
@@ -213,7 +164,6 @@
    "away": "1. FSV Mainz 05",
    "tv": [
     "Sky Sport Bundesliga 3",
-    "WOW",
     "DAZN"
    ]
   },
@@ -225,7 +175,8 @@
    "home": "Bayer Leverkusen",
    "away": "Borussia Mönchengladbach",
    "tv": [
-    "Sky Sport Bundesliga 1"
+    "Sky Sport Bundesliga 1",
+    "DAZN"
    ]
   },
   {
@@ -237,7 +188,6 @@
    "away": "1899 Hoffenheim",
    "tv": [
     "Sky Sport Bundesliga 2",
-    "WOW",
     "DAZN"
    ]
   },
@@ -250,7 +200,6 @@
    "away": "1. FC Köln",
    "tv": [
     "Sky Sport Bundesliga 4",
-    "WOW",
     "DAZN"
    ]
   },
@@ -263,7 +212,6 @@
    "away": "Hamburger SV",
    "tv": [
     "Sky Sport Bundesliga 5",
-    "WOW",
     "DAZN"
    ]
   },
@@ -668,7 +616,7 @@
    "away": "Como 1907",
    "tv": [
     "Sky Sport Austria 1",
-    "DAZN"
+    "Sky Sport Austria 3"
    ]
   },
   {
@@ -680,7 +628,7 @@
    "away": "Schachtjor Donezk",
    "tv": [
     "Sky Sport Austria 1",
-    "DAZN"
+    "Sky Sport Austria 4"
    ]
   },
   {
@@ -702,7 +650,8 @@
    "home": "FC Arsenal",
    "away": "Real Madrid",
    "tv": [
-    "Sky Sport Austria 1"
+    "Sky Sport Austria 1",
+    "Sky Sport Austria 3"
    ]
   },
   {
@@ -737,7 +686,7 @@
    "away": "FC Porto",
    "tv": [
     "Sky Sport Austria 1",
-    "DAZN"
+    "Sky Sport Austria 4"
    ]
   },
   {
@@ -749,7 +698,7 @@
    "away": "Atletico Madrid",
    "tv": [
     "Sky Sport Austria 1",
-    "DAZN"
+    "Sky Sport Austria 7"
    ]
   },
   {
@@ -761,7 +710,7 @@
    "away": "FK Bodø/Glimt",
    "tv": [
     "Sky Sport Austria 1",
-    "DAZN"
+    "Sky Sport Austria 6"
    ]
   },
   {
