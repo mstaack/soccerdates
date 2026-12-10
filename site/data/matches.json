@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T18:38:36.810Z",
+ "generatedAt": "2026-12-10T20:30:15.392Z",
  "matches": [
   {
    "id": "194099",
@@ -91,132 +91,6 @@
    ]
   },
   {
-   "id": "192231",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T17:45:00.000Z",
-   "home": "Real Betis Balompié",
-   "away": "Como 1907",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 3",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192232",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T17:45:00.000Z",
-   "home": "Slovan Bratislava",
-   "away": "Schachtjor Donezk",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 4",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "194782",
-   "competition": "liga",
-   "round": "08. Spieltag",
-   "kickoff": "2026-12-09T19:00:00.000Z",
-   "home": "Rayo Vallecano",
-   "away": "Athletic Bilbao",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192233",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "FC Arsenal",
-   "away": "Real Madrid",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 3",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192234",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "Borussia Dortmund",
-   "away": "Inter Mailand",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 2",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192235",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "Linzer ASK",
-   "away": "Fenerbahçe Istanbul",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192236",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "FC Liverpool",
-   "away": "FC Porto",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 4",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192237",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "PSV Eindhoven",
-   "away": "Atletico Madrid",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 7",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192238",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "RC Lens",
-   "away": "FK Bodø/Glimt",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 6",
-    "DAZN"
-   ]
-  },
-  {
-   "id": "192239",
-   "competition": "ucl",
-   "round": "06. Spieltag",
-   "kickoff": "2026-12-09T20:00:00.000Z",
-   "home": "VfB Stuttgart",
-   "away": "OSC Lille",
-   "tv": [
-    "Sky Sport Austria 1",
-    "Sky Sport Austria 5",
-    "DAZN"
-   ]
-  },
-  {
    "id": "198495",
    "competition": "bl2",
    "round": "15. Spieltag",
@@ -225,6 +99,7 @@
    "away": "1. FC Kaiserslautern",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Top Event"
    ]
   },
@@ -237,6 +112,7 @@
    "away": "1. FC Nürnberg",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Top Event"
    ]
   },
@@ -273,6 +149,7 @@
    "away": "SV Darmstadt 98",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -286,6 +163,7 @@
    "away": "Hannover 96",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -299,6 +177,7 @@
    "away": "Karlsruher SC",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 5",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -366,58 +245,16 @@
    ]
   },
   {
-   "id": "193680",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "FC Arsenal",
-   "away": "AFC Bournemouth",
-   "tv": []
-  },
-  {
-   "id": "193681",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "Brighton and Hove Albion",
-   "away": "FC Everton",
-   "tv": []
-  },
-  {
-   "id": "193682",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "Coventry City",
-   "away": "Aston Villa",
-   "tv": []
-  },
-  {
-   "id": "193683",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "tv": []
-  },
-  {
    "id": "193684",
    "competition": "pl",
    "round": "15. Spieltag",
    "kickoff": "2026-12-12T15:00:00.000Z",
    "home": "FC Fulham",
    "away": "Brentford FC",
-   "tv": []
-  },
-  {
-   "id": "193685",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "Hull City AFC",
-   "away": "Tottenham Hotspur",
-   "tv": []
+   "tv": [
+    "Sky Sport Mix",
+    "WOW"
+   ]
   },
   {
    "id": "193686",
@@ -436,7 +273,9 @@
    "home": "FC Liverpool",
    "away": "Leeds United",
    "tv": [
-    "RTL"
+    "RTL",
+    "Sky Sport Premier League",
+    "WOW"
    ]
   },
   {
@@ -446,16 +285,10 @@
    "kickoff": "2026-12-12T15:00:00.000Z",
    "home": "Manchester City",
    "away": "FC Chelsea",
-   "tv": []
-  },
-  {
-   "id": "193689",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-12T15:00:00.000Z",
-   "home": "AFC Sunderland",
-   "away": "Nottingham Forest",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "WOW"
+   ]
   },
   {
    "id": "200348",
@@ -524,6 +357,7 @@
    "away": "1. FC Heidenheim 1846",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Top Event"
    ]
   },
@@ -536,6 +370,7 @@
    "away": "VfL Wolfsburg",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Top Event"
    ]
   },
@@ -548,6 +383,7 @@
    "away": "FC St. Pauli",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 2",
     "Sky Sport Top Event"
    ]
   },
@@ -560,6 +396,43 @@
    "away": "FC Valencia",
    "tv": [
     "DAZN"
+   ]
+  },
+  {
+   "id": "193680",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "home": "FC Arsenal",
+   "away": "AFC Bournemouth",
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "WOW"
+   ]
+  },
+  {
+   "id": "193681",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "home": "Brighton and Hove Albion",
+   "away": "FC Everton",
+   "tv": [
+    "Sky Sport Mix",
+    "WOW"
+   ]
+  },
+  {
+   "id": "193689",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-13T14:00:00.000Z",
+   "home": "AFC Sunderland",
+   "away": "Nottingham Forest",
+   "tv": [
+    "Sky Sport",
+    "Sky Sport Austria 4"
    ]
   },
   {
@@ -582,6 +455,18 @@
    "away": "Athletic Bilbao",
    "tv": [
     "DAZN"
+   ]
+  },
+  {
+   "id": "193682",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-13T16:30:00.000Z",
+   "home": "Coventry City",
+   "away": "Aston Villa",
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport Austria 4"
    ]
   },
   {
@@ -618,6 +503,18 @@
    ]
   },
   {
+   "id": "193683",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-13T19:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Manchester United",
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport Austria 4"
+   ]
+  },
+  {
    "id": "200346",
    "competition": "liga",
    "round": "16. Spieltag",
@@ -626,6 +523,19 @@
    "away": "CA Osasuna",
    "tv": [
     "DAZN"
+   ]
+  },
+  {
+   "id": "193685",
+   "competition": "pl",
+   "round": "15. Spieltag",
+   "kickoff": "2026-12-14T20:00:00.000Z",
+   "home": "Hull City AFC",
+   "away": "Tottenham Hotspur",
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 2"
    ]
   },
   {
