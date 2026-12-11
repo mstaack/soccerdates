@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:30:15.392Z",
+ "generatedAt": "2026-12-11T21:38:47.126Z",
  "matches": [
   {
    "id": "194099",
@@ -202,7 +202,8 @@
    "away": "FC Augsburg",
    "tv": [
     "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
+    "Sky Sport Top Event",
+    "DAZN"
    ]
   },
   {
@@ -214,7 +215,6 @@
    "away": "1. FC Union Berlin",
    "tv": [
     "Sky Sport Bundesliga 3",
-    "WOW",
     "DAZN"
    ]
   },
@@ -227,7 +227,6 @@
    "away": "RB Leipzig",
    "tv": [
     "Sky Sport Bundesliga 2",
-    "WOW",
     "DAZN"
    ]
   },
@@ -240,7 +239,6 @@
    "away": "SV Elversberg",
    "tv": [
     "Sky Sport Bundesliga 4",
-    "WOW",
     "DAZN"
    ]
   },
