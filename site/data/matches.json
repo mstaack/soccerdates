@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T21:38:47.126Z",
+ "generatedAt": "2026-12-12T20:20:53.646Z",
  "matches": [
   {
    "id": "194099",
@@ -86,56 +86,6 @@
    "kickoff": "2026-11-17T19:45:00.000Z",
    "home": "Bosnien-Herzegowina",
    "away": "Rumänien",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "198495",
-   "competition": "bl2",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-11T17:30:00.000Z",
-   "home": "Arminia Bielefeld",
-   "away": "1. FC Kaiserslautern",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 3",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198496",
-   "competition": "bl2",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-11T17:30:00.000Z",
-   "home": "1. FC Magdeburg",
-   "away": "1. FC Nürnberg",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 4",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198298",
-   "competition": "bl1",
-   "round": "13. Spieltag",
-   "kickoff": "2026-12-11T19:30:00.000Z",
-   "home": "Hamburger SV",
-   "away": "FC Schalke 04",
-   "tv": [
-    "RTL",
-    "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "200342",
-   "competition": "liga",
-   "round": "16. Spieltag",
-   "kickoff": "2026-12-11T20:00:00.000Z",
-   "home": "Elche C.F.",
-   "away": "FC Sevilla",
    "tv": [
     "DAZN"
    ]
