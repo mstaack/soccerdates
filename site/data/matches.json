@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:55:22.654Z",
+ "generatedAt": "2026-12-16T00:53:05.155Z",
  "matches": [
   {
    "id": "194099",
@@ -86,30 +86,6 @@
    "kickoff": "2026-11-17T19:45:00.000Z",
    "home": "Bosnien-Herzegowina",
    "away": "Rumänien",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "193685",
-   "competition": "pl",
-   "round": "15. Spieltag",
-   "kickoff": "2026-12-14T20:00:00.000Z",
-   "home": "Hull City AFC",
-   "away": "Tottenham Hotspur",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 2"
-   ]
-  },
-  {
-   "id": "200343",
-   "competition": "liga",
-   "round": "16. Spieltag",
-   "kickoff": "2026-12-14T20:00:00.000Z",
-   "home": "Espanyol Barcelona",
-   "away": "R.C. Celta de Vigo",
    "tv": [
     "DAZN"
    ]
