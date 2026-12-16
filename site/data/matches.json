@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:53:05.155Z",
+ "generatedAt": "2026-12-16T15:44:55.215Z",
  "matches": [
   {
    "id": "194099",
@@ -173,7 +173,10 @@
    "kickoff": "2026-12-19T12:30:00.000Z",
    "home": "Brentford FC",
    "away": "Newcastle United",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport Austria 2"
+   ]
   },
   {
    "id": "200357",
@@ -194,9 +197,8 @@
    "home": "Bayer Leverkusen",
    "away": "Eintracht Frankfurt",
    "tv": [
-    "Sky Sport Bundesliga",
-    "WOW",
-    "DAZN"
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
    ]
   },
   {
@@ -207,7 +209,7 @@
    "home": "FC Augsburg",
    "away": "SC Paderborn 07",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 2",
     "WOW",
     "DAZN"
    ]
@@ -220,7 +222,7 @@
    "home": "1. FSV Mainz 05",
    "away": "1. FC Köln",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 4",
     "WOW",
     "DAZN"
    ]
@@ -233,7 +235,7 @@
    "home": "SV Elversberg",
    "away": "Hamburger SV",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 3",
     "WOW",
     "DAZN"
    ]
@@ -254,7 +256,10 @@
    "kickoff": "2026-12-19T15:00:00.000Z",
    "home": "Leeds United",
    "away": "FC Fulham",
-   "tv": []
+   "tv": [
+    "Sky Sport Mix",
+    "WOW"
+   ]
   },
   {
    "id": "193697",
@@ -264,7 +269,8 @@
    "home": "Manchester City",
    "away": "Hull City AFC",
    "tv": [
-    "RTL"
+    "Sky Sport Premier League",
+    "Sky Sport Austria 2"
    ]
   },
   {
@@ -285,7 +291,10 @@
    "kickoff": "2026-12-19T17:30:00.000Z",
    "home": "FC Liverpool",
    "away": "Tottenham Hotspur",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport Austria 2"
+   ]
   },
   {
    "id": "198303",
@@ -388,7 +397,10 @@
    "kickoff": "2026-12-20T14:00:00.000Z",
    "home": "Brighton and Hove Albion",
    "away": "Ipswich Town",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "WOW"
+   ]
   },
   {
    "id": "193698",
@@ -397,7 +409,11 @@
    "kickoff": "2026-12-20T14:00:00.000Z",
    "home": "Nottingham Forest",
    "away": "FC Everton",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193699",
@@ -406,7 +422,10 @@
    "kickoff": "2026-12-20T14:00:00.000Z",
    "home": "AFC Sunderland",
    "away": "Crystal Palace",
-   "tv": []
+   "tv": [
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
   },
   {
    "id": "198305",
@@ -437,7 +456,11 @@
    "kickoff": "2026-12-20T16:30:00.000Z",
    "home": "FC Arsenal",
    "away": "Manchester United",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "198308",
@@ -501,7 +524,11 @@
    "kickoff": "2026-12-21T20:00:00.000Z",
    "home": "FC Chelsea",
    "away": "Aston Villa",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200350",
@@ -1660,50 +1687,51 @@
    ]
   },
   {
+   "id": "200545",
+   "competition": "pokal",
+   "round": "Viertelfinale",
+   "kickoff": "2027-02-02T19:45:00.000Z",
+   "home": "Eintracht Frankfurt",
+   "away": "SC Freiburg",
+   "tv": [
+    "ARD",
+    "Sky Sport"
+   ]
+  },
+  {
    "id": "200542",
    "competition": "pokal",
    "round": "Viertelfinale",
-   "kickoff": "2027-02-01T23:00:00.000Z",
+   "kickoff": "2027-02-03T19:45:00.000Z",
    "home": "FC Augsburg",
    "away": "FC Bayern München",
    "tv": [
     "RTL",
-    "WOW"
-   ]
-  },
-  {
-   "id": "200543",
-   "competition": "pokal",
-   "round": "Viertelfinale",
-   "kickoff": "2027-02-02T23:00:00.000Z",
-   "home": "SV Darmstadt 98",
-   "away": "RB Leipzig",
-   "tv": [
-    "RTL",
-    "WOW"
-   ]
-  },
-  {
-   "id": "200545",
-   "competition": "pokal",
-   "round": "Viertelfinale",
-   "kickoff": "2027-02-02T23:00:00.000Z",
-   "home": "Eintracht Frankfurt",
-   "away": "SC Freiburg",
-   "tv": [
-    "RTL",
-    "WOW"
+    "Sky Sport"
    ]
   },
   {
    "id": "200544",
    "competition": "pokal",
    "round": "Viertelfinale",
-   "kickoff": "2027-02-08T23:00:00.000Z",
+   "kickoff": "2027-02-09T19:45:00.000Z",
    "home": "Holstein Kiel",
    "away": "VfB Stuttgart",
    "tv": [
+    "ARD",
+    "Sky Sport"
+   ]
+  },
+  {
+   "id": "200543",
+   "competition": "pokal",
+   "round": "Viertelfinale",
+   "kickoff": "2027-02-10T19:45:00.000Z",
+   "home": "SV Darmstadt 98",
+   "away": "RB Leipzig",
+   "tv": [
     "RTL",
+    "Sky Sport",
     "WOW"
    ]
   },
