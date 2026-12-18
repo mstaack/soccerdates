@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:44:55.215Z",
+ "generatedAt": "2026-12-18T10:55:05.323Z",
  "matches": [
   {
    "id": "194099",
@@ -99,6 +99,7 @@
    "away": "VfL Osnabrück",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Top Event"
    ]
   },
@@ -111,6 +112,7 @@
    "away": "Holstein Kiel",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Top Event"
    ]
   },
@@ -136,6 +138,7 @@
    "away": "Arminia Bielefeld",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 5",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -149,6 +152,7 @@
    "away": "Hertha BSC",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -162,6 +166,7 @@
    "away": "Dynamo Dresden",
    "tv": [
     "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
@@ -198,7 +203,8 @@
    "away": "Eintracht Frankfurt",
    "tv": [
     "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
+    "Sky Sport Top Event",
+    "DAZN"
    ]
   },
   {
@@ -210,7 +216,6 @@
    "away": "SC Paderborn 07",
    "tv": [
     "Sky Sport Bundesliga 2",
-    "WOW",
     "DAZN"
    ]
   },
@@ -223,7 +228,6 @@
    "away": "1. FC Köln",
    "tv": [
     "Sky Sport Bundesliga 4",
-    "WOW",
     "DAZN"
    ]
   },
@@ -236,7 +240,6 @@
    "away": "Hamburger SV",
    "tv": [
     "Sky Sport Bundesliga 3",
-    "WOW",
     "DAZN"
    ]
   },
@@ -352,6 +355,7 @@
    "away": "Eintracht Braunschweig",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 3",
     "Sky Sport Top Event"
    ]
   },
@@ -364,6 +368,7 @@
    "away": "1. FC Kaiserslautern",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 2",
     "Sky Sport Top Event"
    ]
   },
@@ -376,6 +381,7 @@
    "away": "SpVgg Greuther Fürth",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Bundesliga 4",
     "Sky Sport Top Event"
    ]
   },
