@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T10:55:05.323Z",
+ "generatedAt": "2026-12-19T10:26:22.056Z",
  "matches": [
   {
    "id": "194099",
@@ -88,45 +88,6 @@
    "away": "Rumänien",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "198505",
-   "competition": "bl2",
-   "round": "16. Spieltag",
-   "kickoff": "2026-12-18T17:30:00.000Z",
-   "home": "1. FC Nürnberg",
-   "away": "VfL Osnabrück",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 3",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198508",
-   "competition": "bl2",
-   "round": "16. Spieltag",
-   "kickoff": "2026-12-18T17:30:00.000Z",
-   "home": "Energie Cottbus",
-   "away": "Holstein Kiel",
-   "tv": [
-    "Sky Sport Bundesliga 2",
-    "Sky Sport Bundesliga 4",
-    "Sky Sport Top Event"
-   ]
-  },
-  {
-   "id": "198302",
-   "competition": "bl1",
-   "round": "14. Spieltag",
-   "kickoff": "2026-12-18T19:30:00.000Z",
-   "home": "FC Bayern München",
-   "away": "SV Werder Bremen",
-   "tv": [
-    "Sat.1",
-    "Sky Sport Bundesliga 1",
-    "Sky Sport Top Event"
    ]
   },
   {
