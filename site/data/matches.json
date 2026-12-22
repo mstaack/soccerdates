@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:31:46.143Z",
+ "generatedAt": "2026-12-22T12:21:43.258Z",
  "matches": [
   {
    "id": "194099",
@@ -88,19 +88,6 @@
    "away": "Rumänien",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "193694",
-   "competition": "pl",
-   "round": "16. Spieltag",
-   "kickoff": "2026-12-21T20:00:00.000Z",
-   "home": "FC Chelsea",
-   "away": "Aston Villa",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
    ]
   },
   {
@@ -740,8 +727,8 @@
    "home": "FC Schalke 04",
    "away": "SV Werder Bremen",
    "tv": [
-    "Sky Sport Bundesliga",
-    "WOW"
+    "RTL",
+    "Sky Sport Bundesliga"
    ]
   },
   {
