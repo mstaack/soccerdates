@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:21:43.258Z",
+ "generatedAt": "2026-12-23T11:57:38.482Z",
  "matches": [
   {
    "id": "194099",
@@ -409,9 +409,7 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "FC Liverpool",
    "away": "Coventry City",
-   "tv": [
-    "RTL"
-   ]
+   "tv": []
   },
   {
    "id": "193623",
