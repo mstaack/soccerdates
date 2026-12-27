@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:57:38.482Z",
+ "generatedAt": "2026-12-27T11:32:36.145Z",
  "matches": [
   {
    "id": "194099",
@@ -99,101 +99,6 @@
    "away": "Real Betis Balompié",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "193595",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T12:30:00.000Z",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193598",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T15:00:00.000Z",
-   "home": "FC Everton",
-   "away": "AFC Sunderland",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193599",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T15:00:00.000Z",
-   "home": "FC Fulham",
-   "away": "Brighton and Hove Albion",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Mix",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193601",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T15:00:00.000Z",
-   "home": "Ipswich Town",
-   "away": "Brentford FC",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193604",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T15:00:00.000Z",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193600",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T17:30:00.000Z",
-   "home": "Hull City AFC",
-   "away": "FC Liverpool",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193603",
-   "competition": "pl",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-26T20:00:00.000Z",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
    ]
   },
   {
@@ -730,6 +635,30 @@
    ]
   },
   {
+   "id": "198513",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-15T17:30:00.000Z",
+   "home": "Arminia Bielefeld",
+   "away": "Hannover 96",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198516",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-15T17:30:00.000Z",
+   "home": "SpVgg Greuther Fürth",
+   "away": "Karlsruher SC",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
    "id": "198330",
    "competition": "bl1",
    "round": "17. Spieltag",
@@ -738,6 +667,45 @@
    "away": "1. FSV Mainz 05",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198512",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-16T12:00:00.000Z",
+   "home": "Holstein Kiel",
+   "away": "VfL Bochum",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198514",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-16T12:00:00.000Z",
+   "home": "1. FC Magdeburg",
+   "away": "1. FC Heidenheim 1846",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198515",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-16T12:00:00.000Z",
+   "home": "Eintracht Braunschweig",
+   "away": "FC St. Pauli",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
   },
@@ -813,6 +781,55 @@
    "kickoff": "2027-01-16T17:30:00.000Z",
    "home": "Eintracht Frankfurt",
    "away": "FC Bayern München",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198510",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-16T19:30:00.000Z",
+   "home": "Hertha BSC",
+   "away": "1. FC Nürnberg",
+   "tv": [
+    "RTL",
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198509",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-17T12:30:00.000Z",
+   "home": "1. FC Kaiserslautern",
+   "away": "Energie Cottbus",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198511",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-17T12:30:00.000Z",
+   "home": "Dynamo Dresden",
+   "away": "VfL Wolfsburg",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198517",
+   "competition": "bl2",
+   "round": "17. Spieltag",
+   "kickoff": "2027-01-17T12:30:00.000Z",
+   "home": "VfL Osnabrück",
+   "away": "SV Darmstadt 98",
    "tv": [
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
@@ -1019,6 +1036,30 @@
    ]
   },
   {
+   "id": "198521",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-22T17:30:00.000Z",
+   "home": "Dynamo Dresden",
+   "away": "1. FC Nürnberg",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198524",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-22T17:30:00.000Z",
+   "home": "Eintracht Braunschweig",
+   "away": "1. FC Magdeburg",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
    "id": "198344",
    "competition": "bl1",
    "round": "18. Spieltag",
@@ -1027,6 +1068,45 @@
    "away": "SC Freiburg",
    "tv": [
     "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198518",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-23T12:00:00.000Z",
+   "home": "Hannover 96",
+   "away": "Energie Cottbus",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198520",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-23T12:00:00.000Z",
+   "home": "Hertha BSC",
+   "away": "VfL Bochum",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198526",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-23T12:00:00.000Z",
+   "home": "VfL Osnabrück",
+   "away": "1. FC Heidenheim 1846",
+   "tv": [
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Bundesliga 7",
     "Sky Sport Top Event"
    ]
   },
@@ -1089,6 +1169,55 @@
    "kickoff": "2027-01-23T17:30:00.000Z",
    "home": "Hamburger SV",
    "away": "Borussia Dortmund",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198519",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-23T19:30:00.000Z",
+   "home": "1. FC Kaiserslautern",
+   "away": "VfL Wolfsburg",
+   "tv": [
+    "RTL",
+    "Sky Sport Bundesliga 2",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198522",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-24T12:30:00.000Z",
+   "home": "Holstein Kiel",
+   "away": "SV Darmstadt 98",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198523",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-24T12:30:00.000Z",
+   "home": "Arminia Bielefeld",
+   "away": "Karlsruher SC",
+   "tv": [
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "198525",
+   "competition": "bl2",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-24T12:30:00.000Z",
+   "home": "SpVgg Greuther Fürth",
+   "away": "FC St. Pauli",
    "tv": [
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
