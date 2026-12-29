@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T13:51:12.535Z",
+ "generatedAt": "2026-12-29T13:15:39.197Z",
  "matches": [
   {
    "id": "194099",
@@ -86,17 +86,6 @@
    "kickoff": "2026-11-17T19:45:00.000Z",
    "home": "Bosnien-Herzegowina",
    "away": "Rumänien",
-   "tv": [
-    "DAZN"
-   ]
-  },
-  {
-   "id": "200350",
-   "competition": "liga",
-   "round": "17. Spieltag",
-   "kickoff": "2026-12-21T20:00:00.000Z",
-   "home": "Athletic Bilbao",
-   "away": "Real Betis Balompié",
    "tv": [
     "DAZN"
    ]
@@ -251,6 +240,17 @@
    "tv": []
   },
   {
+   "id": "200946",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-02T13:00:00.000Z",
+   "home": "Rayo Vallecano",
+   "away": "Atletico Madrid",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
    "id": "193616",
    "competition": "pl",
    "round": "19. Spieltag",
@@ -296,6 +296,17 @@
    "tv": []
   },
   {
+   "id": "200943",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-02T15:15:00.000Z",
+   "home": "UD Levante",
+   "away": "FC Valencia",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
    "id": "193615",
    "competition": "pl",
    "round": "19. Spieltag",
@@ -303,6 +314,39 @@
    "home": "AFC Bournemouth",
    "away": "Aston Villa",
    "tv": []
+  },
+  {
+   "id": "200948",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-02T17:30:00.000Z",
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200942",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-02T20:00:00.000Z",
+   "home": "Espanyol Barcelona",
+   "away": "FC Barcelona",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200949",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-03T13:00:00.000Z",
+   "home": "FC Villarreal",
+   "away": "FC Sevilla",
+   "tv": [
+    "DAZN"
+   ]
   },
   {
    "id": "193619",
@@ -314,6 +358,17 @@
    "tv": []
   },
   {
+   "id": "200947",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-03T15:15:00.000Z",
+   "home": "Real Madrid",
+   "away": "FC Getafe",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
    "id": "193622",
    "competition": "pl",
    "round": "19. Spieltag",
@@ -321,6 +376,50 @@
    "home": "Manchester City",
    "away": "Tottenham Hotspur",
    "tv": []
+  },
+  {
+   "id": "200944",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-03T17:30:00.000Z",
+   "home": "FC Malaga",
+   "away": "Elche C.F.",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200945",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-03T17:30:00.000Z",
+   "home": "Racing Santander",
+   "away": "Athletic Bilbao",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200941",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-03T20:00:00.000Z",
+   "home": "R.C. Celta de Vigo",
+   "away": "Deportivo La Coruña",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200940",
+   "competition": "liga",
+   "round": "18. Spieltag",
+   "kickoff": "2027-01-04T20:00:00.000Z",
+   "home": "Real Betis Balompié",
+   "away": "Deportivo Alaves",
+   "tv": [
+    "DAZN"
+   ]
   },
   {
    "id": "193625",
@@ -380,6 +479,28 @@
     "Sat.1",
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "200954",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-08T20:00:00.000Z",
+   "home": "Elche C.F.",
+   "away": "FC Getafe",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200952",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-09T13:00:00.000Z",
+   "home": "Atletico Madrid",
+   "away": "Racing Santander",
+   "tv": [
+    "DAZN"
    ]
   },
   {
@@ -448,6 +569,17 @@
    ]
   },
   {
+   "id": "200953",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-09T15:15:00.000Z",
+   "home": "Deportivo La Coruña",
+   "away": "Rayo Vallecano",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
    "id": "198315",
    "competition": "bl1",
    "round": "15. Spieltag",
@@ -457,6 +589,28 @@
    "tv": [
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
+   ]
+  },
+  {
+   "id": "200957",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-09T20:00:00.000Z",
+   "home": "Real Madrid",
+   "away": "UD Levante",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200950",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-10T13:00:00.000Z",
+   "home": "Deportivo Alaves",
+   "away": "Real Sociedad",
+   "tv": [
+    "DAZN"
    ]
   },
   {
@@ -471,12 +625,67 @@
    ]
   },
   {
+   "id": "200955",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-10T15:15:00.000Z",
+   "home": "Espanyol Barcelona",
+   "away": "Real Betis Balompié",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200959",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-10T15:15:00.000Z",
+   "home": "FC Valencia",
+   "away": "FC Malaga",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
    "id": "198316",
    "competition": "bl1",
    "round": "15. Spieltag",
    "kickoff": "2027-01-10T16:30:00.000Z",
    "home": "Hamburger SV",
    "away": "Bayer Leverkusen",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200951",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-10T17:30:00.000Z",
+   "home": "Athletic Bilbao",
+   "away": "FC Villarreal",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200956",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-10T20:00:00.000Z",
+   "home": "CA Osasuna",
+   "away": "FC Barcelona",
+   "tv": [
+    "DAZN"
+   ]
+  },
+  {
+   "id": "200958",
+   "competition": "liga",
+   "round": "19. Spieltag",
+   "kickoff": "2027-01-11T20:00:00.000Z",
+   "home": "FC Sevilla",
+   "away": "R.C. Celta de Vigo",
    "tv": [
     "DAZN"
    ]
