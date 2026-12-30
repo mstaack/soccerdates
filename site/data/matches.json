@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:15:39.197Z",
+ "generatedAt": "2026-12-30T12:29:27.096Z",
  "matches": [
   {
    "id": "194099",
@@ -88,43 +88,6 @@
    "away": "Rumänien",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "193610",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "home": "Hull City AFC",
-   "away": "Leeds United",
-   "tv": [
-    "Sky Sport",
-    "WOW"
-   ]
-  },
-  {
-   "id": "193614",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-29T19:30:00.000Z",
-   "home": "Tottenham Hotspur",
-   "away": "Brighton and Hove Albion",
-   "tv": [
-    "Sky Sport Mix",
-    "WOW"
-   ]
-  },
-  {
-   "id": "193608",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-29T20:15:00.000Z",
-   "home": "FC Everton",
-   "away": "Manchester City",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
    ]
   },
   {
@@ -237,7 +200,11 @@
    "kickoff": "2027-01-02T12:30:00.000Z",
    "home": "Brighton and Hove Albion",
    "away": "Manchester United",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200946",
@@ -257,7 +224,12 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "FC Arsenal",
    "away": "Ipswich Town",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193617",
@@ -266,7 +238,12 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "Brentford FC",
    "away": "Crystal Palace",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193621",
@@ -275,7 +252,12 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "FC Liverpool",
    "away": "Coventry City",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Mix",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193623",
@@ -284,7 +266,12 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "Nottingham Forest",
    "away": "FC Fulham",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193624",
@@ -293,7 +280,12 @@
    "kickoff": "2027-01-02T15:00:00.000Z",
    "home": "AFC Sunderland",
    "away": "Hull City AFC",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200943",
@@ -313,7 +305,11 @@
    "kickoff": "2027-01-02T17:30:00.000Z",
    "home": "AFC Bournemouth",
    "away": "Aston Villa",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200948",
@@ -355,7 +351,11 @@
    "kickoff": "2027-01-03T14:00:00.000Z",
    "home": "FC Chelsea",
    "away": "Newcastle United",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200947",
@@ -375,7 +375,11 @@
    "kickoff": "2027-01-03T16:30:00.000Z",
    "home": "Manchester City",
    "away": "Tottenham Hotspur",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "200944",
@@ -428,7 +432,12 @@
    "kickoff": "2027-01-05T19:30:00.000Z",
    "home": "FC Arsenal",
    "away": "Brentford FC",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
   },
   {
    "id": "193626",
@@ -437,7 +446,11 @@
    "kickoff": "2027-01-05T19:30:00.000Z",
    "home": "Brighton and Hove Albion",
    "away": "AFC Bournemouth",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
   },
   {
    "id": "193627",
@@ -446,7 +459,11 @@
    "kickoff": "2027-01-05T19:30:00.000Z",
    "home": "FC Everton",
    "away": "Aston Villa",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
   },
   {
    "id": "193628",
@@ -455,7 +472,11 @@
    "kickoff": "2027-01-05T19:30:00.000Z",
    "home": "Nottingham Forest",
    "away": "Hull City AFC",
-   "tv": []
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
   },
   {
    "id": "193629",
@@ -465,7 +486,74 @@
    "home": "AFC Sunderland",
    "away": "FC Liverpool",
    "tv": [
-    "RTL"
+    "RTL",
+    "Sky Sport Mix",
+    "WOW"
+   ]
+  },
+  {
+   "id": "201376",
+   "competition": "pl",
+   "round": "20. Spieltag",
+   "kickoff": "2027-01-06T19:30:00.000Z",
+   "home": "Crystal Palace",
+   "away": "FC Chelsea",
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
+  },
+  {
+   "id": "201377",
+   "competition": "pl",
+   "round": "20. Spieltag",
+   "kickoff": "2027-01-06T19:30:00.000Z",
+   "home": "FC Fulham",
+   "away": "Tottenham Hotspur",
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
+  },
+  {
+   "id": "201378",
+   "competition": "pl",
+   "round": "20. Spieltag",
+   "kickoff": "2027-01-06T19:30:00.000Z",
+   "home": "Ipswich Town",
+   "away": "Coventry City",
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport"
+   ]
+  },
+  {
+   "id": "201379",
+   "competition": "pl",
+   "round": "20. Spieltag",
+   "kickoff": "2027-01-06T20:15:00.000Z",
+   "home": "Leeds United",
+   "away": "Manchester City",
+   "tv": [
+    "Sky Sport Mix",
+    "Sky Sport",
+    "Sky Sport Austria 1"
+   ]
+  },
+  {
+   "id": "201380",
+   "competition": "pl",
+   "round": "20. Spieltag",
+   "kickoff": "2027-01-07T20:00:00.000Z",
+   "home": "Manchester United",
+   "away": "Newcastle United",
+   "tv": [
+    "Sky Sport Top Event",
+    "Sky Sport Premier League",
+    "Sky Sport Austria 1"
    ]
   },
   {
@@ -880,6 +968,15 @@
    ]
   },
   {
+   "id": "201385",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T12:30:00.000Z",
+   "home": "Coventry City",
+   "away": "FC Everton",
+   "tv": []
+  },
+  {
    "id": "198329",
    "competition": "bl1",
    "round": "17. Spieltag",
@@ -945,6 +1042,51 @@
    ]
   },
   {
+   "id": "201384",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T15:00:00.000Z",
+   "home": "FC Chelsea",
+   "away": "AFC Sunderland",
+   "tv": []
+  },
+  {
+   "id": "201386",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T15:00:00.000Z",
+   "home": "Hull City AFC",
+   "away": "FC Arsenal",
+   "tv": []
+  },
+  {
+   "id": "201387",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T15:00:00.000Z",
+   "home": "FC Liverpool",
+   "away": "Crystal Palace",
+   "tv": []
+  },
+  {
+   "id": "201388",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T15:00:00.000Z",
+   "home": "Manchester City",
+   "away": "Nottingham Forest",
+   "tv": []
+  },
+  {
+   "id": "201389",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T15:00:00.000Z",
+   "home": "Newcastle United",
+   "away": "FC Fulham",
+   "tv": []
+  },
+  {
    "id": "198333",
    "competition": "bl1",
    "round": "17. Spieltag",
@@ -955,6 +1097,15 @@
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
    ]
+  },
+  {
+   "id": "201382",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-16T17:30:00.000Z",
+   "home": "Aston Villa",
+   "away": "Manchester United",
+   "tv": []
   },
   {
    "id": "198510",
@@ -1006,6 +1157,15 @@
    ]
   },
   {
+   "id": "201381",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-17T14:00:00.000Z",
+   "home": "AFC Bournemouth",
+   "away": "Ipswich Town",
+   "tv": []
+  },
+  {
    "id": "198336",
    "competition": "bl1",
    "round": "17. Spieltag",
@@ -1026,6 +1186,24 @@
    "tv": [
     "DAZN"
    ]
+  },
+  {
+   "id": "201390",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-17T16:30:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "Leeds United",
+   "tv": []
+  },
+  {
+   "id": "201383",
+   "competition": "pl",
+   "round": "21. Spieltag",
+   "kickoff": "2027-01-18T20:00:00.000Z",
+   "home": "Brentford FC",
+   "away": "Brighton and Hove Albion",
+   "tv": []
   },
   {
    "id": "192240",
@@ -1333,6 +1511,24 @@
    ]
   },
   {
+   "id": "201395",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-23T15:00:00.000Z",
+   "home": "FC Fulham",
+   "away": "Aston Villa",
+   "tv": []
+  },
+  {
+   "id": "201396",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-23T15:00:00.000Z",
+   "home": "Ipswich Town",
+   "away": "Hull City AFC",
+   "tv": []
+  },
+  {
    "id": "198343",
    "competition": "bl1",
    "round": "18. Spieltag",
@@ -1343,6 +1539,15 @@
     "Sky Sport Bundesliga 1",
     "Sky Sport Top Event"
    ]
+  },
+  {
+   "id": "201391",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-23T17:30:00.000Z",
+   "home": "FC Arsenal",
+   "away": "Newcastle United",
+   "tv": []
   },
   {
    "id": "198519",
@@ -1356,6 +1561,15 @@
     "Sky Sport Bundesliga 2",
     "Sky Sport Top Event"
    ]
+  },
+  {
+   "id": "201392",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-23T20:00:00.000Z",
+   "home": "Brighton and Hove Albion",
+   "away": "Manchester City",
+   "tv": []
   },
   {
    "id": "198522",
@@ -1394,6 +1608,42 @@
    ]
   },
   {
+   "id": "201393",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-24T14:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Tottenham Hotspur",
+   "tv": []
+  },
+  {
+   "id": "201394",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-24T14:00:00.000Z",
+   "home": "FC Everton",
+   "away": "Brentford FC",
+   "tv": []
+  },
+  {
+   "id": "201399",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-24T14:00:00.000Z",
+   "home": "Nottingham Forest",
+   "away": "AFC Bournemouth",
+   "tv": []
+  },
+  {
+   "id": "201400",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-24T14:00:00.000Z",
+   "home": "AFC Sunderland",
+   "away": "Coventry City",
+   "tv": []
+  },
+  {
    "id": "198341",
    "competition": "bl1",
    "round": "18. Spieltag",
@@ -1416,6 +1666,15 @@
    ]
   },
   {
+   "id": "201398",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-24T16:30:00.000Z",
+   "home": "Manchester United",
+   "away": "FC Liverpool",
+   "tv": []
+  },
+  {
    "id": "198339",
    "competition": "bl1",
    "round": "18. Spieltag",
@@ -1425,6 +1684,15 @@
    "tv": [
     "DAZN"
    ]
+  },
+  {
+   "id": "201397",
+   "competition": "pl",
+   "round": "22. Spieltag",
+   "kickoff": "2027-01-25T20:00:00.000Z",
+   "home": "Leeds United",
+   "away": "FC Chelsea",
+   "tv": []
   },
   {
    "id": "192258",
@@ -1625,6 +1893,96 @@
    ]
   },
   {
+   "id": "201407",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-30T12:30:00.000Z",
+   "home": "FC Liverpool",
+   "away": "FC Everton",
+   "tv": []
+  },
+  {
+   "id": "201402",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-30T15:00:00.000Z",
+   "home": "Aston Villa",
+   "away": "Ipswich Town",
+   "tv": []
+  },
+  {
+   "id": "201409",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-30T15:00:00.000Z",
+   "home": "Newcastle United",
+   "away": "Brighton and Hove Albion",
+   "tv": []
+  },
+  {
+   "id": "201404",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-30T17:30:00.000Z",
+   "home": "FC Chelsea",
+   "away": "Nottingham Forest",
+   "tv": []
+  },
+  {
+   "id": "201401",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-31T14:00:00.000Z",
+   "home": "AFC Bournemouth",
+   "away": "FC Fulham",
+   "tv": []
+  },
+  {
+   "id": "201405",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-31T14:00:00.000Z",
+   "home": "Coventry City",
+   "away": "Leeds United",
+   "tv": []
+  },
+  {
+   "id": "201406",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-31T14:00:00.000Z",
+   "home": "Hull City AFC",
+   "away": "Crystal Palace",
+   "tv": []
+  },
+  {
+   "id": "201410",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-31T14:00:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Sunderland",
+   "tv": []
+  },
+  {
+   "id": "201408",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-01-31T16:30:00.000Z",
+   "home": "Manchester City",
+   "away": "FC Arsenal",
+   "tv": []
+  },
+  {
+   "id": "201403",
+   "competition": "pl",
+   "round": "23. Spieltag",
+   "kickoff": "2027-02-01T20:00:00.000Z",
+   "home": "Brentford FC",
+   "away": "Manchester United",
+   "tv": []
+  },
+  {
    "id": "200545",
    "competition": "pokal",
    "round": "Viertelfinale",
@@ -1649,6 +2007,123 @@
    ]
   },
   {
+   "id": "201417",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-05T20:00:00.000Z",
+   "home": "Leeds United",
+   "away": "AFC Bournemouth",
+   "tv": []
+  },
+  {
+   "id": "201416",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T12:30:00.000Z",
+   "home": "Ipswich Town",
+   "away": "Tottenham Hotspur",
+   "tv": []
+  },
+  {
+   "id": "201412",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T15:00:00.000Z",
+   "home": "Brighton and Hove Albion",
+   "away": "Hull City AFC",
+   "tv": []
+  },
+  {
+   "id": "201413",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T15:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Coventry City",
+   "tv": []
+  },
+  {
+   "id": "201419",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T15:00:00.000Z",
+   "home": "Nottingham Forest",
+   "away": "Brentford FC",
+   "tv": []
+  },
+  {
+   "id": "201420",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T15:00:00.000Z",
+   "home": "AFC Sunderland",
+   "away": "Aston Villa",
+   "tv": []
+  },
+  {
+   "id": "201418",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-06T17:30:00.000Z",
+   "home": "Manchester United",
+   "away": "FC Chelsea",
+   "tv": []
+  },
+  {
+   "id": "201414",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-07T14:00:00.000Z",
+   "home": "FC Everton",
+   "away": "Newcastle United",
+   "tv": []
+  },
+  {
+   "id": "201415",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-07T14:00:00.000Z",
+   "home": "FC Fulham",
+   "away": "Manchester City",
+   "tv": []
+  },
+  {
+   "id": "201411",
+   "competition": "pl",
+   "round": "24. Spieltag",
+   "kickoff": "2027-02-07T16:30:00.000Z",
+   "home": "FC Arsenal",
+   "away": "FC Liverpool",
+   "tv": []
+  },
+  {
+   "id": "201421",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-09T19:30:00.000Z",
+   "home": "Aston Villa",
+   "away": "AFC Bournemouth",
+   "tv": []
+  },
+  {
+   "id": "201423",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-09T19:30:00.000Z",
+   "home": "Crystal Palace",
+   "away": "Brentford FC",
+   "tv": []
+  },
+  {
+   "id": "201426",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-09T19:30:00.000Z",
+   "home": "Hull City AFC",
+   "away": "AFC Sunderland",
+   "tv": []
+  },
+  {
    "id": "200544",
    "competition": "pokal",
    "round": "Viertelfinale",
@@ -1659,6 +2134,51 @@
     "ARD",
     "Sky Sport"
    ]
+  },
+  {
+   "id": "201428",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-09T20:15:00.000Z",
+   "home": "Manchester United",
+   "away": "Brighton and Hove Albion",
+   "tv": []
+  },
+  {
+   "id": "201422",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-10T19:30:00.000Z",
+   "home": "Coventry City",
+   "away": "FC Liverpool",
+   "tv": []
+  },
+  {
+   "id": "201424",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-10T19:30:00.000Z",
+   "home": "FC Everton",
+   "away": "Leeds United",
+   "tv": []
+  },
+  {
+   "id": "201425",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-10T19:30:00.000Z",
+   "home": "FC Fulham",
+   "away": "Nottingham Forest",
+   "tv": []
+  },
+  {
+   "id": "201429",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-10T19:30:00.000Z",
+   "home": "Newcastle United",
+   "away": "FC Chelsea",
+   "tv": []
   },
   {
    "id": "200543",
@@ -1672,6 +2192,204 @@
     "Sky Sport",
     "WOW"
    ]
+  },
+  {
+   "id": "201430",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-10T20:15:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "Manchester City",
+   "tv": []
+  },
+  {
+   "id": "201427",
+   "competition": "pl",
+   "round": "25. Spieltag",
+   "kickoff": "2027-02-11T20:00:00.000Z",
+   "home": "Ipswich Town",
+   "away": "FC Arsenal",
+   "tv": []
+  },
+  {
+   "id": "201432",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T12:30:00.000Z",
+   "home": "FC Arsenal",
+   "away": "FC Fulham",
+   "tv": []
+  },
+  {
+   "id": "201431",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T15:00:00.000Z",
+   "home": "AFC Bournemouth",
+   "away": "Crystal Palace",
+   "tv": []
+  },
+  {
+   "id": "201433",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T15:00:00.000Z",
+   "home": "Brentford FC",
+   "away": "Coventry City",
+   "tv": []
+  },
+  {
+   "id": "201435",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T15:00:00.000Z",
+   "home": "FC Chelsea",
+   "away": "Ipswich Town",
+   "tv": []
+  },
+  {
+   "id": "201436",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T15:00:00.000Z",
+   "home": "Leeds United",
+   "away": "Aston Villa",
+   "tv": []
+  },
+  {
+   "id": "201440",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T15:00:00.000Z",
+   "home": "AFC Sunderland",
+   "away": "FC Everton",
+   "tv": []
+  },
+  {
+   "id": "201438",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-20T17:30:00.000Z",
+   "home": "Manchester City",
+   "away": "Newcastle United",
+   "tv": []
+  },
+  {
+   "id": "201437",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-21T14:00:00.000Z",
+   "home": "FC Liverpool",
+   "away": "Hull City AFC",
+   "tv": []
+  },
+  {
+   "id": "201439",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-21T16:30:00.000Z",
+   "home": "Nottingham Forest",
+   "away": "Manchester United",
+   "tv": []
+  },
+  {
+   "id": "201434",
+   "competition": "pl",
+   "round": "26. Spieltag",
+   "kickoff": "2027-02-22T20:00:00.000Z",
+   "home": "Brighton and Hove Albion",
+   "away": "Tottenham Hotspur",
+   "tv": []
+  },
+  {
+   "id": "201445",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-26T20:00:00.000Z",
+   "home": "FC Fulham",
+   "away": "Leeds United",
+   "tv": []
+  },
+  {
+   "id": "201446",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T12:30:00.000Z",
+   "home": "Hull City AFC",
+   "away": "Manchester City",
+   "tv": []
+  },
+  {
+   "id": "201442",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T15:00:00.000Z",
+   "home": "Coventry City",
+   "away": "AFC Bournemouth",
+   "tv": []
+  },
+  {
+   "id": "201443",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T15:00:00.000Z",
+   "home": "Crystal Palace",
+   "away": "AFC Sunderland",
+   "tv": []
+  },
+  {
+   "id": "201444",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T15:00:00.000Z",
+   "home": "FC Everton",
+   "away": "Nottingham Forest",
+   "tv": []
+  },
+  {
+   "id": "201447",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T15:00:00.000Z",
+   "home": "Ipswich Town",
+   "away": "Brighton and Hove Albion",
+   "tv": []
+  },
+  {
+   "id": "201449",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T15:00:00.000Z",
+   "home": "Newcastle United",
+   "away": "Brentford FC",
+   "tv": []
+  },
+  {
+   "id": "201450",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-27T17:30:00.000Z",
+   "home": "Tottenham Hotspur",
+   "away": "FC Liverpool",
+   "tv": []
+  },
+  {
+   "id": "201441",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-28T14:00:00.000Z",
+   "home": "Aston Villa",
+   "away": "FC Chelsea",
+   "tv": []
+  },
+  {
+   "id": "201448",
+   "competition": "pl",
+   "round": "27. Spieltag",
+   "kickoff": "2027-02-28T16:30:00.000Z",
+   "home": "Manchester United",
+   "away": "FC Arsenal",
+   "tv": []
   },
   {
    "id": "188724",
