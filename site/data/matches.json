@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T12:29:27.096Z",
+ "generatedAt": "2026-12-31T12:50:51.766Z",
  "matches": [
   {
    "id": "194099",
@@ -88,96 +88,6 @@
    "away": "Rumänien",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "193606",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "home": "Coventry City",
-   "away": "Brentford FC",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport"
-   ]
-  },
-  {
-   "id": "193607",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "home": "Crystal Palace",
-   "away": "AFC Bournemouth",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport"
-   ]
-  },
-  {
-   "id": "193609",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "home": "FC Fulham",
-   "away": "FC Arsenal",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport"
-   ]
-  },
-  {
-   "id": "193612",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "home": "Manchester United",
-   "away": "AFC Sunderland",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport"
-   ]
-  },
-  {
-   "id": "193613",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T19:30:00.000Z",
-   "home": "Newcastle United",
-   "away": "Nottingham Forest",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport",
-    "Sky Sport Austria 1"
-   ]
-  },
-  {
-   "id": "193605",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T20:15:00.000Z",
-   "home": "Aston Villa",
-   "away": "FC Liverpool",
-   "tv": [
-    "Sky Sport",
-    "WOW"
-   ]
-  },
-  {
-   "id": "193611",
-   "competition": "pl",
-   "round": "18. Spieltag",
-   "kickoff": "2026-12-30T20:15:00.000Z",
-   "home": "Ipswich Town",
-   "away": "FC Chelsea",
-   "tv": [
-    "Sky Sport",
-    "WOW"
    ]
   },
   {
