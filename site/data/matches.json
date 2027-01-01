@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:50:51.766Z",
+ "generatedAt": "2027-01-01T13:21:37.955Z",
  "matches": [
   {
    "id": "194099",
@@ -509,7 +509,7 @@
    "home": "VfB Stuttgart",
    "away": "FC Augsburg",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 2",
     "WOW",
     "DAZN"
    ]
@@ -522,7 +522,7 @@
    "home": "1899 Hoffenheim",
    "away": "SV Elversberg",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 5",
     "WOW",
     "DAZN"
    ]
@@ -535,9 +535,8 @@
    "home": "Eintracht Frankfurt",
    "away": "FC Schalke 04",
    "tv": [
-    "Sky Sport Bundesliga",
-    "WOW",
-    "DAZN"
+    "Sky Sport Bundesliga 1",
+    "Sky Sport Top Event"
    ]
   },
   {
@@ -548,7 +547,7 @@
    "home": "1. FC Köln",
    "away": "SC Freiburg",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 3",
     "WOW",
     "DAZN"
    ]
@@ -561,7 +560,7 @@
    "home": "SC Paderborn 07",
    "away": "RB Leipzig",
    "tv": [
-    "Sky Sport Bundesliga",
+    "Sky Sport Bundesliga 4",
     "WOW",
     "DAZN"
    ]
