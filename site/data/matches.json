@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T13:21:37.955Z",
+ "generatedAt": "2027-01-02T11:54:32.227Z",
  "matches": [
   {
    "id": "194099",
@@ -88,19 +88,6 @@
    "away": "Rumänien",
    "tv": [
     "DAZN"
-   ]
-  },
-  {
-   "id": "193620",
-   "competition": "pl",
-   "round": "19. Spieltag",
-   "kickoff": "2027-01-01T20:00:00.000Z",
-   "home": "Leeds United",
-   "away": "FC Everton",
-   "tv": [
-    "Sky Sport Top Event",
-    "Sky Sport Premier League",
-    "Sky Sport Austria 1"
    ]
   },
   {
